@@ -1,0 +1,10 @@
+[project]
+name = "env-sentinel"
+version = "0.1.0"
+description = "扫描 .env 契约漂移和疑似 secret 泄漏。"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.scripts]
+env-sentinel = "env_sentinel.cli:main"

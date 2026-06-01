@@ -1,0 +1,12 @@
+name: "env-sentinel"
+description: "扫描 .env 契约漂移和疑似 secret 泄漏。"
+inputs:
+  args:
+    description: "CLI 参数"
+    required: false
+    default: ""
+runs:
+  using: "composite"
+  steps:
+    - shell: bash
+      run: python3 "$GITHUB_ACTION_PATH/src/env_sentinel/cli.py" ${{ inputs.args }}
